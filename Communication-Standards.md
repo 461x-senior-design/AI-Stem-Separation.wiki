@@ -1,0 +1,1 @@
+The main channel of communication will be the Discord server made for this project. Teammates are expected to respond/react within 24 hours of receiving a message. If 24 hours pass with no response, one team member will reach out to the unresponsive team member over text message. Announcements for upcoming assignments, due dates, etc., will also be hosted in the discord server. 

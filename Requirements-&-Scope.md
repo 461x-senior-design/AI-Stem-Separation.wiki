@@ -21,3 +21,11 @@ Impact: Users won't trust the product
 Mitigation: Start with algorithmic, standard scoring and then add ML elements
 
 Add links
+
+---
+
+# User Stories
+
+As a [DJ, Producer, Audio Engineer], I want to upload an audio file and separate stems, so that I can isolate vocals and instruments for remixing or analysis.
+
+As a researcher, I want to save and replay model runs so I can ensure reproducible results.

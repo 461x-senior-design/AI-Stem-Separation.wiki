@@ -1,19 +1,3 @@
-What data you collect, how you protect it, and any ethical risks or mitigations. Demonstrates responsible engineering, even for student projects.
+There is no data that is collected from users. No authentication from the users is required for usage. 
 
-What kind of data do you collect? What data don't you collect?
-
-What are your security practices?
-
-Is there any authentication?
-
-Is there logging or monitoring?
-
-What are some ethical considerations?
-
-What are the privacy considerations?
-
-What is the environmental impact?
-
-What are the inclusivity and accessibility features?
-
-Is there any bias?
+Thankfully, our project will generate negligible emissions per inference. Training our model will be produce the most amount of CO2, which is minimized thanks to the efficiency of the U-Net Architecture compared to LLMs. The inference cost of one stem split will be a fraction of the cost of asking ChatGPT a question.
