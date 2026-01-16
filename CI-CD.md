@@ -215,8 +215,4 @@ git commit -m "Update docs [skip ci]"
 - **Ruff Documentation**: https://docs.astral.sh/ruff/
 - **GitHub Actions Docs**: https://docs.github.com/en/actions
 - **pytest Documentation**: https://docs.pytest.org/
-- **CI Badge** (add to README.md):
-  ```markdown
-  [![CI Pipeline](https://github.com/YOUR_USERNAME/AI-Stem-Separation/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/AI-Stem-Separation/actions)
-  ```
 
