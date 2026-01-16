@@ -3,8 +3,7 @@
 ## Language & Tools
 
 * **Language:** Python 3.9+
-* **Linter:** Flake8
-* **Formatter:** Black (recommended)
+* **Linter & Formatter:** Ruff
 
 ## Code Repository
 
