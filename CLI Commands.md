@@ -5,9 +5,32 @@
 
 ## `separate`
 
+Separates a given audio file into 4 stem files. 
+- `bass.wav`
+- `drums.wav`
+- `vocals.wav`
+- `other.wav`
+
 **Usage:** separate [OPTIONS]
 
 **Options:**
-  `-i`, `--input-file` TEXT  Name of input audio file.  \[required\]  
-  `-o`, `--output-dir` TEXT  Name of output directory.  
-  `--help`                 Show this message and exit.  
+```text
+  -i, --input-file TEXT  Name of input audio file.  [required]
+  -o, --output-dir TEXT  Name of output directory.
+  --help                 Show this message and exit.
+```
+### Example Usage
+
+``` bash
+separate -i example.wav -o new_directory
+```
+
+```text
+Song Name: test.wav
+
+example/
+├── drums-test.wav
+├── vocals-test.wav
+├── bass-test.wav
+└── other-test.wav
+```
