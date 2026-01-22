@@ -8,6 +8,6 @@
 **Usage:** separate [OPTIONS]
 
 **Options:**
-  `-i`, `--input-file` TEXT  Name of input audio file.  \[required\]
-  `-o`, `--output-dir` TEXT  Name of output directory.
-  `--help`                 Show this message and exit.
+  `-i`, `--input-file` TEXT  Name of input audio file.  \[required\]  
+  `-o`, `--output-dir` TEXT  Name of output directory.  
+  `--help`                 Show this message and exit.  
