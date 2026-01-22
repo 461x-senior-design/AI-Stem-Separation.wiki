@@ -11,7 +11,7 @@ Separates a given audio file into 4 stem files.
 - `vocals.wav`
 - `other.wav`
 
-**Usage:** separate [OPTIONS]
+**Usage:** `separate [OPTIONS]`
 
 **Options:**
 ```text
@@ -29,7 +29,7 @@ separate -i example.wav -o new_directory
 ```text
 Song Name: test.wav
 
-example/
+new_directory/
 ├── drums-test.wav
 ├── vocals-test.wav
 ├── bass-test.wav
