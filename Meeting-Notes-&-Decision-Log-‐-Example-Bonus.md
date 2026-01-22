@@ -25,30 +25,34 @@ What sort of action items came out of the meeting?
 
 ## Division of Programming Tasks for Sprint #1 (30 min)
 
-- Austin: 
+- **Austin:** 
 	- CLI
 		- `separate` command
 			- Flags for target input and output.
 	- .`pyproject.toml`
-- Haedon: 
+- **Haedon:** 
 	- Input Validation
 	- Output Validation
-- Jose: 
+- **Jose:**
 	- Preprocessing
 	- Reconstruction
 	- Audio I/O
-- Ryan: 
+- **Ryan:** 
 	- Model Inference Integration
-- Cameron: 
+- **Cameron:**
 	- Training Scaffold
 	- Submission
 
 
 ## File Structure (5 min)
 
+- `src/`
+- `tests/`
+- `.gitignore`
 - `README.md`
-- `src`
 - `pyproject.toml`
+- `requirements.txt`
+- `ruff.toml`
 
 ## GitHub Rules and Policies for Group (15 min)
 
