@@ -25,6 +25,7 @@ Separates a given audio file into 4 stem files.
 separate -i example.wav -o new_directory
 ```
 
+### Example Output
 ```text
 Song Name: test.wav
 
