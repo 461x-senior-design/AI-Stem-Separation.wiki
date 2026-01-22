@@ -27,11 +27,11 @@ separate -i example.wav -o new_directory
 
 ### Example Output
 ```text
-Song Name: test.wav
+Song Name: example.wav
 
 new_directory/
-├── drums-test.wav
-├── vocals-test.wav
-├── bass-test.wav
-└── other-test.wav
+├── drums-example.wav
+├── vocals-example.wav
+├── bass-example.wav
+└── other-example.wav
 ```
