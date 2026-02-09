@@ -51,9 +51,16 @@ What sort of action items came out of the meeting?
   ├───────────────┼───────────────┤
   │ Dev Team      │ Ryan + Austin │
   └───────────────┴───────────────┘
-  Sprint Goals & Priorities
 
-## Priorities
+  Role/Person
+
+  Scrum Master / Jose
+  Product Owner / Haedon
+  Dev Team / Ryan + Austin
+
+## Sprint Goals & Priorities
+
+### Priorities
 
   - Communication! This will be crucial this sprint, since we will need to work together to
   integrate our sections of code.
@@ -85,18 +92,18 @@ What sort of action items came out of the meeting?
       - inference/
       - utility/
 
-## Major Decisions and Questions
+### Major Decisions and Questions
 
   One big decision we made during our sprint planning meeting is to restructure our source
   folder. Currently, we have a few subfolders for our preprocessing, reconstruction, models,
   and training. The new src/ folder structure will be the following:
 
   src/
-  ├── processing/
-  ├── cli/
-  ├── models/
-  ├── inference/
-  └── utility/
+  . processing/
+  . cli/
+  . models/
+  . inference/
+  . utility/
 
 
 ---
