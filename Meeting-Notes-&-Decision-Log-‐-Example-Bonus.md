@@ -42,15 +42,6 @@ What sort of action items came out of the meeting?
   Creating user stories that lead to tickets is the bridge between business and engineering.
 
 ## Team Roles
-  ┌───────────────┬───────────────┐
-  │     Role      │    Person     │
-  ├───────────────┼───────────────┤
-  │ Scrum Master  │ Jose          │
-  ├───────────────┼───────────────┤
-  │ Product Owner │ Haedon        │
-  ├───────────────┼───────────────┤
-  │ Dev Team      │ Ryan + Austin │
-  └───────────────┴───────────────┘
 
   Role/Person
 
